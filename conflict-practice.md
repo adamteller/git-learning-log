@@ -18,3 +18,4 @@
 - Rebase rewrites history, so only use it on local branches
 - Interactive rebase is powerful for cleaning up work before sharing
 - Git stash is a lifesaver for context switching
+- And in the Secret mission of the project, we actually use it
